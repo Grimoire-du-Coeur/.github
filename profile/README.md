@@ -100,7 +100,6 @@ Un portail qui recense **toutes** les œuvres Atlus disponibles en français, un
 |---|---|---|
 | **[p1-relecture](https://github.com/Grimoire-du-Coeur/p1-relecture)** <br> <sub>Relecture en ligne de la traduction de Persona 1, avec vérification automatique des contraintes du jeu</sub> | Outil web | [![Étoiles de p1-relecture](https://img.shields.io/github/stars/Grimoire-du-Coeur/p1-relecture?style=flat-square&color=002654&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/p1-relecture) |
 | **[Web Patcher universel](https://personalegrimoireducoeur.fr/patcher/)** <br> <sub>Applique un patch `.xdelta` ou `.ips` directement dans le navigateur — rien n'est envoyé sur un serveur</sub> | WebAssembly | [🌐](https://personalegrimoireducoeur.fr/patcher/) |
-| **[megaten-traductions-francaises](https://github.com/chenetulipe/megaten-traductions-francaises)** <br> <sub>Le répertoire centralisé des fan-trads FR de toute la franchise Megami Tensei</sub> | Archive | [![Étoiles de megaten-traductions-francaises](https://img.shields.io/github/stars/chenetulipe/megaten-traductions-francaises?style=flat-square&color=002654&labelColor=0D0D0D&logo=github)](https://github.com/chenetulipe/megaten-traductions-francaises) |
 
 <img src="https://raw.githubusercontent.com/Grimoire-du-Coeur/.github/main/profile/assets/divider.svg" width="100%" alt="">
 
