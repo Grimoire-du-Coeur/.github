@@ -1,0 +1,35 @@
+# Vérifie chaque semaine (et à la demande) que le profil de l'organisation tient debout :
+#   - les liens de profile/README.md répondent encore ;
+#   - les SVG de profile/assets sont du XML bien formé.
+# Même contrôle en local : python .github/scripts/verifier_profil.py
+name: Vérification du profil
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # chaque lundi à 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verification-profil
+  cancel-in-progress: true
+
+jobs:
+  verifier:
+    name: Liens et SVG
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Valider les SVG (XML bien formé)
+        run: python3 .github/scripts/verifier_profil.py svg
+
+      - name: Vérifier les liens du README
+        if: ${{ !cancelled() }}
+        run: python3 .github/scripts/verifier_profil.py liens
