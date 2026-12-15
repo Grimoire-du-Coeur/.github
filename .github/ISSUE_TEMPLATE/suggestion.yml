@@ -1,0 +1,23 @@
+name: Proposer une idée
+description: Une amélioration ou une nouvelle fonctionnalité pour ce projet.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: besoin
+    attributes:
+      label: Le besoin
+      description: "Quelle gêne concrète cette idée résout-elle ? Décrivez la situation, pas la solution."
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Ce que vous proposez
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Autres pistes envisagées
+    validations:
+      required: false

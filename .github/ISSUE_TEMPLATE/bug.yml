@@ -1,0 +1,49 @@
+name: Signaler un bug
+description: "Quelque chose ne fonctionne pas comme prévu (patch, outil, site, jeu)."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de signaler ce bug.
+        **Problème de sécurité ?** N'ouvrez pas d'issue : suivez la [politique de sécurité](https://github.com/Grimoire-du-Coeur/.github/blob/main/SECURITY.md).
+        Ne joignez jamais de ROM, d'ISO ni de données de jeu.
+  - type: textarea
+    id: description
+    attributes:
+      label: Ce qui s'est passé
+      description: Et ce que vous attendiez à la place.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Comment le reproduire
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version concernée
+      description: "Version du patch, de l'outil ou de la page (ou la date, si vous ne savez pas)."
+    validations:
+      required: false
+  - type: input
+    id: environnement
+    attributes:
+      label: Environnement
+      description: "Console ou émulateur (avec sa version), navigateur, système."
+      placeholder: "PPSSPP sous Windows, Firefox..."
+    validations:
+      required: false
+  - type: textarea
+    id: complements
+    attributes:
+      label: "Captures d'écran et compléments"
+      description: Une capture ou un message d'erreur aide beaucoup.
+    validations:
+      required: false
