@@ -1,6 +1,8 @@
-# Vérifie chaque semaine (et à la demande) que le profil de l'organisation tient debout :
+# Vérifie que le profil de l'organisation tient debout :
 #   - les liens de profile/README.md répondent encore ;
 #   - les SVG de profile/assets sont du XML bien formé.
+# Lancé chaque semaine, à la demande, et dès qu'un push sur main ou une pull request
+# touche profile/, le script ou ce workflow.
 # Même contrôle en local : python .github/scripts/verifier_profil.py
 name: Vérification du profil
 
@@ -8,12 +10,23 @@ on:
   schedule:
     - cron: "17 6 * * 1"   # chaque lundi à 06:17 UTC
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "profile/**"
+      - ".github/scripts/verifier_profil.py"
+      - ".github/workflows/verification-profil.yml"
+  pull_request:
+    paths:
+      - "profile/**"
+      - ".github/scripts/verifier_profil.py"
+      - ".github/workflows/verification-profil.yml"
 
 permissions:
   contents: read
 
 concurrency:
-  group: verification-profil
+  group: verification-profil-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
