@@ -108,11 +108,12 @@ Un portail qui recense **toutes** les œuvres Atlus disponibles en français, un
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Grimoire-du-Coeur/.github/main/profile/assets/team.svg" width="100%" alt="Hamza — Traduction & dev · Vikmor — Fondateur · chene — Traduction & outils">
+<img src="https://raw.githubusercontent.com/Grimoire-du-Coeur/.github/main/profile/assets/team.svg" width="100%" alt="Hamza — Traduction & dev · Vikmor — Fondateur · chene — Traduction & outils · Rimuru — Dev & infra">
 
 [**@CodeByHaamza**](https://github.com/CodeByHaamza) &nbsp;·&nbsp;
 [**@vikmorp**](https://github.com/vikmorp) &nbsp;·&nbsp;
-[**@chenetulipe**](https://github.com/chenetulipe)
+[**@chenetulipe**](https://github.com/chenetulipe) &nbsp;·&nbsp;
+[**@RimuruLeThug**](https://github.com/RimuruLeThug)
 
 <br>
 
