@@ -39,7 +39,7 @@ on archive tout ce qui existe en français, et on en discute tous les jours.
 
 Des titres Atlus jamais sortis en français, patchés **du script à l'EBOOT**, en passant par les textures et les images.
 
-*Persona 1 · Persona 2: Innocent Sin · Jack Bros. · SMT Synchronicity*
+*[Persona 1](https://personalegrimoireducoeur.fr/p1/) · [Persona 2: Innocent Sin](https://personalegrimoireducoeur.fr/p2is/) · [Jack Bros.](https://personalegrimoireducoeur.fr/jack-bros/) · [SMT Synchronicity](https://personalegrimoireducoeur.fr/synchronicity/)*
 
 </td>
 <td width="50%" valign="top">
@@ -83,10 +83,10 @@ Un portail qui recense **toutes** les œuvres Atlus disponibles en français, un
 
 | Projet | Plateforme | État | |
 |---|---|---|---|
-| 🃏 **[Shin Megami Tensei: Persona](https://github.com/Grimoire-du-Coeur/P1-FR-PSP)** <br> <sub>**Le tout premier Persona**, jamais sorti en français.<br>Script, EBOOT, images et textures.</sub> | PSP | 🟠 En cours | [![Étoiles de P1-FR-PSP](https://img.shields.io/github/stars/Grimoire-du-Coeur/P1-FR-PSP?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/P1-FR-PSP) |
-| **[Persona 2: Innocent Sin](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** <br> <sub>Traduction intégrale + pack de textures HD</sub> | PSP | 🟢 Jouable | [![Étoiles de P2-FR-IS-PSP](https://img.shields.io/github/stars/Grimoire-du-Coeur/P2-IS-FR-PSP?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) |
-| **[Jack Bros.](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB)** <br> <sub>Traduction intégrale v1.0 + patcher web</sub> | Virtual Boy | 🟢 Terminé | [![Étoiles de JackBros-FR-VB](https://img.shields.io/github/stars/Grimoire-du-Coeur/JackBros-FR-VB?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB) |
-| **[SMT: Synchronicity Prologue](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC)** <br> <sub>Le prologue de Strange Journey, en français</sub> | PC | 🟢 Jouable | [![Étoiles de SMT-Synchronicity-FR-PC](https://img.shields.io/github/stars/gc-ultimate117/SMT-Synchronicity-FR-PC?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC) |
+| 🃏 **[Shin Megami Tensei: Persona](https://github.com/Grimoire-du-Coeur/P1-FR-PSP)** <br> <sub>**Le tout premier Persona**, jamais sorti en français.<br>Script, EBOOT, images et textures.</sub><br><sub>[Page du projet](https://personalegrimoireducoeur.fr/p1/) · [Dépôt GitHub](https://github.com/Grimoire-du-Coeur/P1-FR-PSP)</sub> | PSP | 🟠 En cours | [![Étoiles de P1-FR-PSP](https://img.shields.io/github/stars/Grimoire-du-Coeur/P1-FR-PSP?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/P1-FR-PSP) |
+| **[Persona 2: Innocent Sin](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** <br> <sub>Traduction intégrale + pack de textures HD</sub><br><sub>[Page du projet](https://personalegrimoireducoeur.fr/p2is/) · [Dépôt GitHub](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)</sub> | PSP | 🟢 Jouable | [![Étoiles de P2-FR-IS-PSP](https://img.shields.io/github/stars/Grimoire-du-Coeur/P2-IS-FR-PSP?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) |
+| **[Jack Bros.](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB)** <br> <sub>Traduction intégrale v1.0 + patcher web</sub><br><sub>[Page du projet](https://personalegrimoireducoeur.fr/jack-bros/) · [Dépôt GitHub](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB)</sub> | Virtual Boy | 🟢 Terminé | [![Étoiles de JackBros-FR-VB](https://img.shields.io/github/stars/Grimoire-du-Coeur/JackBros-FR-VB?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB) |
+| **[SMT: Synchronicity Prologue](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC)** <br> <sub>Le prologue de Strange Journey, en français</sub><br><sub>[Page du projet](https://personalegrimoireducoeur.fr/synchronicity/) · [Dépôt GitHub](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC)</sub> | PC | 🟢 Jouable | [![Étoiles de SMT-Synchronicity-FR-PC](https://img.shields.io/github/stars/gc-ultimate117/SMT-Synchronicity-FR-PC?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC) |
 
 ### 🕹️ Créations originales
 
@@ -100,6 +100,19 @@ Un portail qui recense **toutes** les œuvres Atlus disponibles en français, un
 |---|---|---|
 | **[p1-relecture](https://github.com/Grimoire-du-Coeur/p1-relecture)** <br> <sub>Relecture en ligne de la traduction de Persona 1, avec vérification automatique des contraintes du jeu</sub> | Outil web | [![Étoiles de p1-relecture](https://img.shields.io/github/stars/Grimoire-du-Coeur/p1-relecture?style=flat-square&color=002654&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/p1-relecture) |
 | **[Web Patcher universel](https://personalegrimoireducoeur.fr/patcher/)** <br> <sub>Applique un patch `.xdelta` ou `.ips` directement dans le navigateur — rien n'est envoyé sur un serveur</sub> | WebAssembly | [🌐](https://personalegrimoireducoeur.fr/patcher/) |
+
+<img src="https://raw.githubusercontent.com/Grimoire-du-Coeur/.github/main/profile/assets/divider.svg" width="100%" alt="">
+
+### Liens
+
+- [Le site](https://personalegrimoireducoeur.fr/)
+- [Shin Megami Tensei: Persona](https://personalegrimoireducoeur.fr/p1/)
+- [Persona 2: Innocent Sin](https://personalegrimoireducoeur.fr/p2is/)
+- [Jack Bros.](https://personalegrimoireducoeur.fr/jack-bros/)
+- [Shin Megami Tensei II](https://personalegrimoireducoeur.fr/smt2/) · [dépôt GitHub](https://github.com/Grimoire-du-Coeur/SMT-II-FR-PSX)
+- [SMT: Synchronicity Prologue](https://personalegrimoireducoeur.fr/synchronicity/)
+- [Persona Q2: New Cinema Labyrinth](https://personalegrimoireducoeur.fr/jeux/persona-q2-new-cinema-labyrinth-fr/) · [dépôt GitHub](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)
+- [Patcher en ligne](https://personalegrimoireducoeur.fr/patcher/)
 
 <img src="https://raw.githubusercontent.com/Grimoire-du-Coeur/.github/main/profile/assets/divider.svg" width="100%" alt="">
 
